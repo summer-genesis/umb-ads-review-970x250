@@ -1,0 +1,447 @@
+/*! normalize.css v3.0.3 | MIT License | github.com/necolas/normalize.css */
+
+/**
+ * 1. Set default font family to sans-serif.
+ * 2. Prevent iOS and IE text size adjust after device orientation change,
+ *    without disabling user zoom.
+ */
+
+html {
+	font-family: sans-serif; /* 1 */
+	-ms-text-size-adjust: 100%; /* 2 */
+	-webkit-text-size-adjust: 100%; /* 2 */
+}
+
+/**
+ * Remove default margin.
+ */
+
+body {
+	margin: 0;
+}
+
+/**
+ * Remove the gray background color from active links in IE 10.
+ */
+
+a {
+	background-color: transparent;
+}
+
+/**
+ * Improve readability of focused elements when they are also in an
+ * active/hover state.
+ */
+
+a:active,
+a:hover {
+	outline: 0;
+	text-decoration: none;
+}
+
+/**
+ * Address style set to `bolder` in Firefox 4+, Safari, and Chrome.
+ */
+
+b,
+strong {
+	font-weight: bold;
+}
+
+/**
+ * Prevent `sub` and `sup` affecting `line-height` in all browsers.
+ */
+
+sub,
+sup {
+	font-size: 75%;
+	line-height: 0;
+	position: relative;
+	vertical-align: baseline;
+}
+
+sup {
+	top: -.5em;
+}
+
+sub {
+	bottom: -.25em;
+}
+
+.ellipsis {
+	white-space: nowrap; /* 1 */
+	text-overflow: ellipsis; /* 2 */
+	overflow: hidden;
+}
+
+html {
+	box-sizing: border-box;
+}
+
+*,
+*:before,
+*:after {
+	box-sizing: inherit;
+}
+
+* {
+	max-height: 1000000px;
+}
+
+body {
+	color: #333;
+	min-width: 320px;
+	background: #fff;
+	font: 16px/1.2 "Arial", "Helvetica Neue", "Helvetica", sans-serif;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+img {
+	height: auto;
+	max-width: 100%;
+	vertical-align: top;
+	display: inline-block;
+}
+
+p {
+	margin: 0 0 1em;
+}
+
+a {
+	text-decoration: none;
+	color: #333;
+}
+
+#wrapper {
+	width: 970px;
+	height: 250px;
+	margin: 0 auto;
+	overflow: hidden;
+	position: relative;
+	vertical-align: top;
+	display: inline-block;
+	background-image: #f7f7f7;
+	border: 3px solid #00b6ed;
+	border-radius: 3px;
+}
+
+.a {
+	position: absolute;
+}
+
+#ad {
+	position: absolute;
+}
+
+.img-01 {
+	top: -3px;
+	left: -3px;
+	-webkit-animation: img-01 5s cubic-bezier(.645, .045, .355, 1) forwards;
+	animation: img-01 5s cubic-bezier(.645, .045, .355, 1) forwards;
+}
+
+.img-01 img {
+	min-width: 728px;
+}
+
+.img-02 {
+	top: -3px;
+	left: -3px;
+	-webkit-animation: img-02 5s cubic-bezier(.645, .045, .355, 1) forwards;
+	animation: img-02 5s cubic-bezier(.645, .045, .355, 1) forwards;
+}
+
+.img-02 img {
+	min-width: 728px;
+}
+
+.text-01 {
+	top: 197px;
+	left: 29px;
+	font-family: Roboto, sans-serif;
+	font-size: 21px;
+	line-height: 23px;
+	font-weight: 700;
+	letter-spacing: 1.5px;
+	color: #00b6ed;
+	-webkit-animation: text-01 5s cubic-bezier(.645, .045, .355, 1) forwards;
+	animation: text-01 5s cubic-bezier(.645, .045, .355, 1) forwards;
+}
+
+.text-01 img {
+	min-width: 728px;
+}
+
+.text-02 {
+	bottom: 8px;
+	right: 12px;
+	font-family: Roboto, sans-serif;
+	font-size: 12px;
+	line-height: 13px;
+	font-weight: 700;
+	letter-spacing: .5px;
+	color: #d3dae9;
+	-webkit-animation: text-02 5s cubic-bezier(.645, .045, .355, 1) forwards;
+	animation: text-02 5s cubic-bezier(.645, .045, .355, 1) forwards;
+}
+
+.text-02 img {
+	min-width: 728px;
+}
+
+.text-03 {
+	top: 108px;
+	left: 30px;
+	font-family: Roboto, sans-serif;
+	font-size: 32px;
+	line-height: 37px;
+	font-weight: 700;
+	letter-spacing: .2px;
+	color: #fff;
+	-webkit-animation: text-02 5s cubic-bezier(.645, .045, .355, 1) forwards;
+	animation: text-02 5s cubic-bezier(.645, .045, .355, 1) forwards;
+}
+
+.text-03 img {
+	min-width: 728px;
+}
+
+.text-04 {
+	top: 148px;
+	left: 30px;
+	font-family: Roboto, sans-serif;
+	font-size: 32px;
+	line-height: 37px;
+	font-weight: 700;
+	letter-spacing: .2px;
+	color: #fff;
+	-webkit-animation: text-04 5s cubic-bezier(.645, .045, .355, 1) forwards;
+	animation: text-04 5s cubic-bezier(.645, .045, .355, 1) forwards;
+}
+
+.text-04 img {
+	min-width: 728px;
+}
+
+.logo {
+	top: 25px;
+	left: 32px;
+	-webkit-animation: logo 5s cubic-bezier(.645, .045, .355, 1) forwards;
+	animation: logo 5s cubic-bezier(.645, .045, .355, 1) forwards;
+}
+
+.logo img {
+	min-width: 133px;
+}
+
+.btn {
+	bottom: 41px;
+	right: 30px;
+}
+
+.btn img {
+	display: block;
+	-webkit-transition: opacity .3s ease;
+	transition: opacity .3s ease;
+}
+
+.btn:hover .image-hover {
+	opacity: 1;
+}
+
+.btn:hover .image-default {
+	opacity: 0;
+}
+
+.btn .image-hover {
+	position: absolute;
+	top: 0;
+	left: 0;
+	opacity: 0;
+}
+
+@-webkit-keyframes img-01 {
+	0%,
+	39% {
+		opacity: 1;
+	}
+
+	42%,
+	100% {
+		opacity: 0;
+	}
+}
+
+@keyframes img-01 {
+	0%,
+	39% {
+		opacity: 1;
+	}
+
+	42%,
+	100% {
+		opacity: 0;
+	}
+}
+
+@-webkit-keyframes img-02 {
+	0%,
+	38% {
+		opacity: 0;
+	}
+
+	41%,
+	100% {
+		opacity: 1;
+	}
+}
+
+@keyframes img-02 {
+	0%,
+	38% {
+		opacity: 0;
+	}
+
+	41%,
+	100% {
+		opacity: 1;
+	}
+}
+
+@-webkit-keyframes text-01 {
+	0% {
+		opacity: 1;
+	}
+
+	2%,
+	18% {
+		opacity: 1;
+	}
+
+	20%,
+	100% {
+		opacity: 1;
+	}
+}
+
+@keyframes text-01 {
+	0% {
+		opacity: 1;
+	}
+
+	2%,
+	18% {
+		opacity: 1;
+	}
+
+	20%,
+	100% {
+		opacity: 1;
+	}
+}
+
+@-webkit-keyframes text-02 {
+	0% {
+		opacity: 1;
+	}
+
+	2%,
+	18% {
+		opacity: 1;
+	}
+
+	20%,
+	100% {
+		opacity: 1;
+	}
+}
+
+@keyframes text-02 {
+	0% {
+		opacity: 1;
+	}
+
+	2%,
+	18% {
+		opacity: 1;
+	}
+
+	20%,
+	100% {
+		opacity: 1;
+	}
+}
+
+@keyframes text-02 {
+	0% {
+		opacity: 1;
+	}
+
+	2%,
+	18% {
+		opacity: 1;
+	}
+
+	20%,
+	100% {
+		opacity: 1;
+	}
+}
+
+@-webkit-keyframes text-04 {
+	0%,
+	38% {
+		opacity: 0;
+	}
+
+	41%,
+	100% {
+		opacity: 1;
+	}
+}
+
+@keyframes text-04 {
+	0%,
+	38% {
+		opacity: 0;
+	}
+
+	41%,
+	100% {
+		opacity: 1;
+	}
+}
+
+@-webkit-keyframes logo {
+	0% {
+		opacity: 1;
+	}
+
+	2%,
+	18% {
+		opacity: 1;
+	}
+
+	20%,
+	100% {
+		opacity: 1;
+	}
+}
+
+@keyframes logo {
+	0% {
+		opacity: 1;
+	}
+
+	2%,
+	18% {
+		opacity: 1;
+	}
+
+	20%,
+	100% {
+		opacity: 1;
+	}
+}
+
